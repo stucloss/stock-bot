@@ -1,0 +1,30 @@
+# requirements.txt
+# Momentum Trading Bot — pinned dependency versions
+# Tested on Python 3.11+
+#
+# Install: pip install -r requirements.txt
+
+# --- Core ---
+python-dotenv==1.0.1
+
+# --- Market Data ---
+yfinance==0.2.54
+pandas==2.2.3
+numpy==1.26.4
+
+# --- Broker API ---
+alpaca-py==0.34.1
+
+# --- Backtesting ---
+backtrader==1.9.78.123
+
+# --- Scheduling ---
+APScheduler==3.10.4
+pytz==2024.2
+
+# --- Plotting (optional but used by backtest equity curve) ---
+matplotlib==3.9.4
+
+# --- Utilities ---
+requests==2.32.3
+urllib3==2.3.0

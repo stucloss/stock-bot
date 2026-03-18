@@ -1,0 +1,27 @@
+# Secrets — NEVER commit these
+.env
+
+# Logs & output
+*.log
+trades.csv
+equity_curve.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
